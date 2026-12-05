@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autodiagnóstico NOM-036-1 | NORMATIVA.COM</title>
+<meta name="description" content="Descubre en 3 minutos si tu empresa cumple con las obligaciones de la NOM-036-1-STPS-2018 sobre manejo manual de cargas. Te ayudamos a cumplir.">
+<meta property="og:title" content="¿Tu empresa cumple con la NOM-036-1?">
+<meta property="og:description" content="Autodiagnóstico gratuito de obligaciones patronales NOM-036-1-STPS-2018: factores de riesgo ergonómico por manejo manual de cargas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ===== CONFIGURACIÓN DE COLORES ===== */
+  :root{
+    --navy:#14233C; --ink:#0F1B33; --muted:#4A5872; --line:#E3E8F0; --bg:#F4F6FA;
+    --accent:#0F766E; --accent-dark:#115E59; --accent-soft:#E3F1EF; --accent-on-dark:#7FD3C7;
+    --ok:#15803D; --no:#B91C1C;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+  h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0}
+  a{color:var(--accent)} a:hover{color:var(--accent-dark)}
+  button{font-family:inherit;cursor:pointer}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  header{background:var(--navy);color:#fff}
+  header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
+  .brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#fff;text-decoration:none}
+  nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+  nav a{color:#fff;text-decoration:none} nav a.hl{color:var(--accent-on-dark);font-weight:600}
+  .hero{background:var(--navy);color:#fff;padding:56px 0 96px}
+  .eyebrow{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-on-dark);font-weight:600}
+  .hero h1{font-size:clamp(34px,5vw,52px);line-height:1.08;max-width:820px;margin:16px 0}
+  .hero p{font-size:19px;color:#D5DEEF;max-width:700px;margin:0}
+  .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:10px;font-size:16px;border:none}
+  .btn:hover{background:var(--accent-dark);color:#fff}
+  .btn-ghost{background:transparent;border:1px solid #7C93BF}
+  .card{max-width:880px;margin:-56px auto 0;background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(20,35,60,.12);padding:40px;display:flex;flex-direction:column;gap:24px}
+  .card h2{font-size:30px}
+  .step{margin:0;color:var(--muted)}
+  .apply{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .opt{background:#fff;color:var(--navy);border:2px solid #C9D3E4;border-radius:12px;padding:18px 14px;font-size:15px;text-align:left}
+  .opt b{display:block;font-size:18px;margin-bottom:2px}
+  .opt.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .hint{font-size:13px;color:#5B6880;margin:0}
+  .bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden}
+  .bar div{height:100%;width:0;background:var(--accent);transition:width .3s}
+  .q{border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:14px}
+  .q-head{display:flex;gap:14px;align-items:flex-start}
+  .ref{flex:none;background:#E9EEF5;color:var(--navy);font-weight:700;font-size:13px;border-radius:6px;padding:4px 8px;white-space:nowrap}
+  .q-text{font-size:16px;font-weight:500}
+  .q-note{display:block;font-size:13px;color:#5B6880;margin-top:4px}
+  .q-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .ans{border-radius:8px;padding:10px 16px;min-height:44px;font-size:14px;font-weight:600;background:#fff}
+  .ans.yes{color:var(--ok);border:1px solid #86C29B} .ans.yes.on{background:var(--ok);color:#fff}
+  .ans.no{color:var(--no);border:1px solid #E5A3A3} .ans.no.on{background:var(--no);color:#fff}
+  .help{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;font-size:14px;padding:10px 14px;border-radius:8px;text-decoration:none}
+  .result{border-radius:14px;padding:28px;background:var(--navy);color:#fff;display:flex;flex-direction:column;gap:12px}
+  .result h3{font-size:28px}
+  .result ul{margin:0;padding-left:20px;color:#fff}
+  .result p{margin:0;color:#D5DEEF}
+  .result a.inline{color:var(--accent-on-dark)}
+  .big{font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;color:var(--accent-on-dark) !important;margin:6px 0 0 !important}
+  .link-btn{align-self:flex-start;background:transparent;color:#D5DEEF;border:1px solid #7C93BF;border-radius:8px;padding:10px 16px;font-size:14px}
+  section.block{padding:64px 0}
+  .tbl{overflow-x:auto;background:#fff;border-radius:14px;border:1px solid var(--line);margin-top:20px}
+  table{width:100%;border-collapse:collapse;min-width:640px}
+  th{background:var(--navy);color:#fff}
+  td,th{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;vertical-align:top}
+  .masses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+  .mass{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+  .mass b{display:block;font-family:'Space Grotesk',sans-serif;font-size:30px;color:var(--navy)}
+  .mass span{font-size:14px;color:var(--muted)}
+  .small{font-size:13px;color:#5B6880;margin:12px 0 0}
+  #contacto{background:var(--accent-soft)}
+  .contact{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;justify-content:space-between}
+  .contact > div:first-child{flex:1 1 420px}
+  .contact h2{font-size:40px;color:var(--accent-dark)}
+  .form{flex:1 1 340px;background:#fff;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 28px rgba(20,35,60,.10)}
+  .form label{font-size:13px;font-weight:600;color:#3B4660}
+  .form input{display:block;width:100%;margin-top:4px;padding:11px;border:1px solid #C9D3E4;border-radius:8px;font-size:15px;font-family:inherit}
+  .form input.bad{border-color:var(--no)}
+  .err{margin:0;font-size:14px;color:var(--no)}
+  .other{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+  footer{background:var(--navy);color:#B9C6DE;font-size:13px;padding:24px 0}
+  footer a{color:var(--accent-on-dark)}
+  [hidden]{display:none!important}
+  @media (max-width:700px){.card{padding:24px}.apply{grid-template-columns:1fr}.masses{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="brand" href="index.html">NORMATIVA.COM</a>
+  <nav>
+    <a href="index.html">NOM-035</a>
+    <a href="#diagnostico">Autodiagnóstico NOM-036</a>
+    <a href="#obligaciones">Obligaciones</a>
+    <a href="#contacto" class="hl">Contacto</a>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">NOM-036-1-STPS-2018 · Manejo manual de cargas</div>
+  <h1>¿Tu empresa cumple con la NOM-036-1?</h1>
+  <p>Si tus trabajadores levantan, bajan, empujan, jalan, transportan o estiban cargas, esta norma te aplica. Responde unas preguntas en menos de 3 minutos y descubre qué obligaciones te faltan.</p>
+  <div class="btns"><a class="btn" href="#diagnostico">Iniciar autodiagnóstico</a><a class="btn btn-ghost" href="#contacto">Hablar con un asesor</a></div>
+</div></section>
+
+<section id="diagnostico" style="padding:0 24px 64px">
+  <div class="card">
+    <div><h2>Autodiagnóstico de cumplimiento</h2><p class="step">Paso 1 · ¿En tu centro de trabajo se manejan cargas de forma manual?</p></div>
+    <div class="apply">
+      <button type="button" class="opt" data-aplica="si"><b>Sí</b>Se manejan cargas de 3 kg o más, más de una vez al día</button>
+      <button type="button" class="opt" data-aplica="no"><b>No</b>No se manejan cargas, o son menores a 3 kg u ocasionales</button>
+    </div>
+    <p class="hint">Manejo manual de cargas: levantar, bajar, empujar, jalar, transportar o estibar materiales con fuerza física, con o sin equipo auxiliar (diablos, carretillas, patines).</p>
+
+    <div id="noAplica" class="result" hidden>
+      <div class="eyebrow">Tu resultado</div>
+      <h3>La NOM-036-1 probablemente no aplica a tu centro de trabajo</h3>
+      <p>La norma aplica solo cuando hay manejo manual de cargas de 3 kg o más de forma cotidiana. Si eso cambia, o si tienes dudas sobre alguna actividad, con gusto la revisamos contigo.</p>
+      <p>Recuerda que la <a class="inline" href="index.html">NOM-035 sobre factores de riesgo psicosocial</a> aplica a todos los centros de trabajo.</p>
+      <a class="btn" href="index.html#diagnostico" style="align-self:flex-start;margin-top:6px">Hacer el autodiagnóstico NOM-035</a>
+    </div>
+
+    <div id="paso2" hidden style="display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><p class="step">Paso 2 · Responde cada obligación</p><strong id="progreso" style="font-size:14px;color:var(--muted)"></strong></div>
+      <div class="bar"><div id="barra"></div></div>
+      <div id="preguntas" style="display:flex;flex-direction:column;gap:16px"></div>
+    </div>
+
+    <div id="resultado" class="result" hidden>
+      <div class="eyebrow">Tu resultado</div>
+      <h3 id="score"></h3>
+      <div id="conBrechas" style="display:flex;flex-direction:column;gap:12px">
+        <p>Obligaciones pendientes:</p>
+        <ul id="listaBrechas"></ul>
+        <p class="big">Nosotros te podemos ayudar.</p>
+        <a class="btn" href="#contacto" style="align-self:flex-start">Dejar mis datos para que me contacten</a>
+      </div>
+      <p id="sinBrechas">Tu empresa reporta cumplir todas las obligaciones de la NOM-036-1. ¿Quieres validarlo antes de una inspección de la STPS? Te acompañamos con una revisión documental y un recorrido.</p>
+      <button type="button" class="link-btn" id="reiniciar">Reiniciar autodiagnóstico</button>
+    </div>
+  </div>
+</section>
+
+<section id="obligaciones" class="block" style="padding-top:24px"><div class="wrap">
+  <h2 style="font-size:30px">Obligaciones del patrón según la NOM-036-1-STPS-2018</h2>
+  <p class="small" style="font-size:15px">A diferencia de la NOM-035, estas obligaciones no dependen del número de trabajadores: aplican a todo centro de trabajo con manejo manual de cargas.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Obligación</th><th>Referencia</th><th>Cómo la verifica la STPS</th></tr></thead>
+    <tbody>
+      <tr><td>5.1 Contar con el análisis de los factores de riesgo ergonómico por manejo manual de cargas</td><td>Cap. 7</td><td>Documental · Física</td></tr>
+      <tr><td>5.2 Adoptar medidas de prevención y/o control (aptitud física, procedimiento de seguridad, medidas de seguridad y programa de ergonomía)</td><td>Cap. 8</td><td>Documental · Física</td></tr>
+      <tr><td>5.3 Efectuar la vigilancia a la salud de los trabajadores ocupacionalmente expuestos</td><td>Cap. 9</td><td>Documental</td></tr>
+      <tr><td>5.4 Informar a los trabajadores sobre las posibles alteraciones a la salud</td><td>5.4</td><td>Documental · Física</td></tr>
+      <tr><td>5.5 Proporcionar capacitación y adiestramiento al personal ocupacionalmente expuesto</td><td>Cap. 10</td><td>Documental · Entrevista</td></tr>
+      <tr><td>5.6 Llevar los registros de medidas preventivas y exámenes médicos</td><td>5.6</td><td>Registro</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 style="font-size:24px;margin-top:48px">Masa máxima que puede levantar o bajar un trabajador (Tabla 1)</h2>
+  <div class="masses">
+    <div class="mass"><b>25 kg</b><span>Hombres de 18 a 45 años</span></div>
+    <div class="mass"><b>20 kg</b><span>Mujeres de 18 a 45 años · Hombres mayores de 45*</span></div>
+    <div class="mass"><b>15 kg</b><span>Mujeres mayores de 45*</span></div>
+    <div class="mass"><b>7 kg</b><span>Menores de 18 años</span></div>
+  </div>
+  <p class="small">* Para mayores de 45 años, la masa máxima se determina con una evaluación médica de aptitud física. Las mujeres en gestación y durante las 10 semanas posteriores al parto no deben manejar cargas de más de 10 kg.</p>
+</div></section>
+
+<section id="contacto" class="block"><div class="wrap contact">
+  <div>
+    <h2>Nosotros te podemos ayudar</h2>
+    <p style="font-size:17px;color:#3B4660">Identificamos las actividades de manejo manual de cargas, estimamos el nivel de riesgo, elaboramos el informe de análisis, el procedimiento de seguridad y el programa de ergonomía, capacitamos a tu personal y dejamos listos tus registros para cualquier inspección.</p>
+  </div>
+  <form class="form" id="datos" novalidate>
+    <div style="font-weight:600;font-size:18px">Déjanos tus datos y te contactamos</div>
+    <label>Nombre *<input type="text" name="nombre" autocomplete="name"></label>
+    <label>Empresa *<input type="text" name="empresa" autocomplete="organization"></label>
+    <label>Puesto<input type="text" name="puesto" autocomplete="organization-title"></label>
+    <label>Ciudad / Estado<input type="text" name="ciudad"></label>
+    <p class="err" id="err" hidden>Escribe tu nombre y el nombre de tu empresa.</p>
+    <button type="submit" class="btn">Enviar por WhatsApp</button>
+    <div style="font-size:13px;color:#5B6880">Se abre WhatsApp con tus datos y tu resultado del autodiagnóstico ya escritos; solo da clic en enviar.</div>
+    <div style="font-size:13px;color:#5B6880">¿Prefieres escribirnos directo? WhatsApp: [TU NÚMERO] · Correo: [TU CORREO]</div>
+    <p style="margin:4px 0 0;font-size:12px;line-height:1.5;color:#5B6880;border-top:1px solid #E3E8F0;padding-top:12px"><strong>Aviso de privacidad simplificado.</strong> [NOMBRE O RAZÓN SOCIAL] es responsable del tratamiento de tu nombre, teléfono, empresa, puesto, ciudad y resultado del autodiagnóstico, que usaremos para contactarte y atender tu solicitud de asesoría. Con tu consentimiento, también para enviarte información de servicios, cursos y eventos; si no lo deseas, indícalo a [TU CORREO]. Consulta el <a href="aviso-privacidad.html">aviso de privacidad integral</a>.</p>
+  </form>
+</div></section>
+
+<section style="padding:0 0 64px"><div class="wrap">
+  <div class="other">
+    <div><div class="eyebrow" style="color:var(--accent)">También te puede interesar</div><div style="font-size:18px;font-weight:600;margin-top:4px">Autodiagnóstico NOM-035: factores de riesgo psicosocial</div></div>
+    <a class="btn" href="index.html#diagnostico">Ir al autodiagnóstico NOM-035</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Este autodiagnóstico es orientativo y no sustituye una evaluación formal de cumplimiento de la NOM-036-1-STPS-2018. © NORMATIVA.COM · <a href="index.html">NOM-035</a> · <a href="aviso-privacidad.html">Aviso de privacidad</a></div></footer>
+
+<script>
+/* ===== CONFIGURACIÓN: tu número de WhatsApp (el mismo que en index.html) =====
+   Solo dígitos, con 52 (lada de México) + 10 dígitos. Ejemplo: "525512345678" */
+const WHATSAPP = "52XXXXXXXXXX";
+
+const PREGUNTAS = [
+  { id:"p1", ref:"5.1 · Cap. 7", corto:"Análisis de los factores de riesgo ergonómico por manejo manual de cargas",
+    texto:"¿Cuentas con el análisis de los factores de riesgo ergonómico por manejo manual de cargas, con su informe por escrito?",
+    nota:"Identificación de actividades, estimación del nivel de riesgo (Apéndices I y II) y, si se requiere, evaluación específica. Debe estar disponible para los trabajadores e integrado al diagnóstico de la NOM-030." },
+  { id:"p2", ref:"5.2 · 8.1", corto:"Aptitud física avalada por un médico",
+    texto:"¿Los trabajadores que manejan cargas cuentan con aptitud física avalada por un médico?" },
+  { id:"p3", ref:"5.2 · 8.2", corto:"Procedimiento de seguridad para el manejo manual de cargas",
+    texto:"¿Tienes un procedimiento de seguridad por escrito para las actividades de manejo manual de cargas?",
+    nota:"Técnica segura, características de la carga, condiciones del ambiente, trayectorias y materiales peligrosos." },
+  { id:"p4", ref:"5.2 · 8.3", corto:"Medidas de seguridad y límites de masa (Tabla 1)",
+    texto:"¿Respetas las masas máximas de la Tabla 1 y aplicas las medidas de seguridad para levantar, transportar, empujar y jalar cargas?",
+    nota:"Incluye usar equipo auxiliar o grupos de carga cuando se rebasa el límite, y no asignar más de 10 kg a mujeres en gestación o en las 10 semanas posteriores al parto." },
+  { id:"p5", ref:"5.2 · 8.4 y 8.5", corto:"Programa de ergonomía para el manejo manual de cargas",
+    texto:"Si tu análisis lo indica, ¿cuentas con un Programa de ergonomía con medidas de control, fechas y responsables?",
+    nota:"Si tu análisis no indica que se requieran medidas de control, responde «Sí cumplo»." },
+  { id:"p6", ref:"5.3 · Cap. 9", corto:"Programa de vigilancia a la salud de los trabajadores expuestos",
+    texto:"¿Tienes un programa de vigilancia a la salud con exámenes médicos iniciales y seguimiento anual, a cargo de un médico con conocimientos en medicina del trabajo?",
+    nota:"El expediente clínico se conserva por lo menos cinco años." },
+  { id:"p7", ref:"5.4", corto:"Información a los trabajadores sobre alteraciones a la salud",
+    texto:"¿Informas a los trabajadores sobre las posibles alteraciones a la salud por el manejo manual de cargas?",
+    nota:"Puede ser con folletos, trípticos, carteles o pláticas informativas." },
+  { id:"p8", ref:"5.5 · Cap. 10", corto:"Capacitación y adiestramiento del personal expuesto",
+    texto:"¿Capacitas al personal que maneja cargas (teoría, práctica y evaluación) y refuerzas la capacitación por lo menos cada dos años?" },
+  { id:"p9", ref:"5.6", corto:"Registros de medidas preventivas y exámenes médicos",
+    texto:"¿Llevas los registros de las medidas preventivas adoptadas y de los exámenes médicos practicados?" }
+];
+
+let aplica = null, resp = {};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+document.querySelectorAll(".opt").forEach(b => b.addEventListener("click", () => {
+  aplica = b.dataset.aplica; resp = {};
+  document.querySelectorAll(".opt").forEach(x => x.classList.toggle("on", x === b));
+  pintar();
+}));
+
+function pintar() {
+  const lista = aplica === "si" ? PREGUNTAS : [];
+  $("noAplica").hidden = aplica !== "no";
+  $("paso2").hidden = aplica !== "si";
+  $("preguntas").innerHTML = lista.map(q => `
+    <div class="q">
+      <div class="q-head"><span class="ref">${esc(q.ref)}</span>
+        <div><span class="q-text">${esc(q.texto)}</span>${q.nota ? `<span class="q-note">${esc(q.nota)}</span>` : ""}</div></div>
+      <div class="q-actions">
+        <button type="button" class="ans yes ${resp[q.id]==="si"?"on":""}" data-q="${q.id}" data-v="si">Sí cumplo</button>
+        <button type="button" class="ans no ${resp[q.id]==="no"?"on":""}" data-q="${q.id}" data-v="no">No / No estoy seguro</button>
+        ${resp[q.id]==="no" ? `<a class="help" href="#contacto">Nosotros te podemos ayudar →</a>` : ""}
+      </div>
+    </div>`).join("");
+  const n = lista.filter(q => resp[q.id]).length;
+  $("progreso").textContent = `${n} de ${lista.length} respondidas`;
+  $("barra").style.width = (lista.length ? n / lista.length * 100 : 0) + "%";
+  const listo = lista.length && n === lista.length;
+  $("resultado").hidden = !listo;
+  if (listo) {
+    const brechas = lista.filter(q => resp[q.id] === "no");
+    const ok = lista.length - brechas.length;
+    $("score").textContent = `Cumples ${ok} de ${lista.length} requisitos (${Math.round(ok / lista.length * 100)}%)`;
+    $("conBrechas").hidden = !brechas.length;
+    $("sinBrechas").hidden = !!brechas.length;
+    $("listaBrechas").innerHTML = brechas.map(q => `<li>${esc(q.ref)} · ${esc(q.corto)}</li>`).join("");
+  }
+}
+
+$("preguntas").addEventListener("click", e => {
+  const b = e.target.closest(".ans"); if (!b) return;
+  resp[b.dataset.q] = b.dataset.v; pintar();
+});
+$("reiniciar").addEventListener("click", () => {
+  aplica = null; resp = {};
+  document.querySelectorAll(".opt").forEach(x => x.classList.remove("on")); pintar();
+  $("diagnostico").scrollIntoView({ behavior: "smooth" });
+});
+
+/* Formulario: abre WhatsApp con los datos y el resultado ya escritos */
+function mensajeWhatsApp(d) {
+  const respondidas = PREGUNTAS.filter(q => resp[q.id]);
+  const brechas = PREGUNTAS.filter(q => resp[q.id] === "no");
+  let t = "Hola, me interesa una asesoría para cumplir con la NOM-036-1 (manejo manual de cargas).\n\n*Mis datos*";
+  t += `\nNombre: ${d.nombre}\nEmpresa: ${d.empresa}`;
+  if (d.puesto) t += `\nPuesto: ${d.puesto}`;
+  if (d.ciudad) t += `\nCiudad: ${d.ciudad}`;
+  if (aplica === "no") {
+    t += "\n\n*Autodiagnóstico NOM-036-1*\nIndiqué que en mi centro de trabajo no se manejan cargas de 3 kg o más de forma cotidiana.";
+  } else if (aplica === "si" && respondidas.length) {
+    t += `\n\n*Autodiagnóstico NOM-036-1*\nCumplo ${respondidas.length - brechas.length} de ${PREGUNTAS.length} requisitos`;
+    if (respondidas.length < PREGUNTAS.length) t += ` (respondí ${respondidas.length})`;
+    if (brechas.length) t += "\nMe faltan:\n" + brechas.map(q => `- ${q.ref} ${q.corto}`).join("\n");
+  } else {
+    t += "\n\n(No hice el autodiagnóstico)";
+  }
+  return t;
+}
+$("datos").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = e.target;
+  const d = Object.fromEntries([...new FormData(f)].map(([k, v]) => [k, String(v).trim()]));
+  const faltan = ["nombre", "empresa"].filter(k => !d[k]);
+  ["nombre", "empresa"].forEach(k => f.elements[k].classList.toggle("bad", faltan.includes(k)));
+  $("err").hidden = !faltan.length;
+  if (faltan.length) { f.elements[faltan[0]].focus(); return; }
+  window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensajeWhatsApp(d))}`, "_blank", "noopener");
+});
+</script>
+</body>
+</html>
