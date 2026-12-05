@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autodiagnóstico NOM-035 | [TU EMPRESA]</title>
+<meta name="description" content="Descubre en 3 minutos si tu empresa cumple con las obligaciones patronales de la NOM-035-STPS-2018. Te ayudamos a cumplir.">
+<meta property="og:title" content="¿Tu empresa cumple con la NOM-035?">
+<meta property="og:description" content="Autodiagnóstico gratuito de obligaciones patronales NOM-035-STPS-2018.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ===== CONFIGURACIÓN DE COLORES ===== */
+  :root{
+    --navy:#14233C; --ink:#0F1B33; --muted:#4A5872; --line:#E3E8F0; --bg:#F4F6FA;
+    --accent:#0F766E; --accent-dark:#115E59; --accent-soft:#E3F1EF; --accent-on-dark:#7FD3C7;
+    --ok:#15803D; --no:#B91C1C;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+  h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0}
+  a{color:var(--accent)} a:hover{color:var(--accent-dark)}
+  button{font-family:inherit;cursor:pointer}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  header{background:var(--navy);color:#fff}
+  header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
+  .brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px}
+  nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+  nav a{color:#fff;text-decoration:none} nav a.hl{color:var(--accent-on-dark);font-weight:600}
+  .hero{background:var(--navy);color:#fff;padding:56px 0 96px}
+  .eyebrow{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-on-dark);font-weight:600}
+  .hero h1{font-size:clamp(34px,5vw,52px);line-height:1.08;max-width:820px;margin:16px 0}
+  .hero p{font-size:19px;color:#D5DEEF;max-width:680px;margin:0}
+  .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:10px;font-size:16px;border:none}
+  .btn:hover{background:var(--accent-dark);color:#fff}
+  .btn-ghost{background:transparent;border:1px solid #7C93BF}
+  .card{max-width:880px;margin:-56px auto 0;background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(20,35,60,.12);padding:40px;display:flex;flex-direction:column;gap:24px}
+  .card h2{font-size:30px}
+  .step{margin:0;color:var(--muted)}
+  .sizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .size{background:#fff;color:var(--navy);border:2px solid #C9D3E4;border-radius:12px;padding:18px 12px;font-size:15px}
+  .size b{display:block;font-size:20px}
+  .size.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden}
+  .bar div{height:100%;width:0;background:var(--accent);transition:width .3s}
+  .q{border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:14px}
+  .q-head{display:flex;gap:14px;align-items:flex-start}
+  .ref{flex:none;background:#E9EEF5;color:var(--navy);font-weight:700;font-size:13px;border-radius:6px;padding:4px 8px}
+  .q-text{font-size:16px;font-weight:500}
+  .q-note{display:block;font-size:13px;color:#5B6880;margin-top:4px}
+  .q-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .ans{border-radius:8px;padding:10px 16px;min-height:44px;font-size:14px;font-weight:600;background:#fff}
+  .ans.yes{color:var(--ok);border:1px solid #86C29B} .ans.yes.on{background:var(--ok);color:#fff}
+  .ans.no{color:var(--no);border:1px solid #E5A3A3} .ans.no.on{background:var(--no);color:#fff}
+  .help{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;font-size:14px;padding:10px 14px;border-radius:8px;text-decoration:none}
+  .result{border-radius:14px;padding:28px;background:var(--navy);color:#fff;display:flex;flex-direction:column;gap:12px}
+  .result h3{font-size:28px}
+  .result ul{margin:0;padding-left:20px;color:#fff}
+  .big{font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;color:var(--accent-on-dark);margin:6px 0 0}
+  .link-btn{align-self:flex-start;background:transparent;color:#D5DEEF;border:1px solid #7C93BF;border-radius:8px;padding:10px 16px;font-size:14px}
+  section.block{padding:64px 0}
+  .tbl{overflow-x:auto;background:#fff;border-radius:14px;border:1px solid var(--line);margin-top:20px}
+  table{width:100%;border-collapse:collapse;min-width:640px}
+  th{background:var(--navy);color:#fff}
+  td,th{padding:12px 14px;border-bottom:1px solid var(--line);text-align:center;font-size:14px}
+  td:first-child,th:first-child{text-align:left}
+  #contacto{background:#EEF4F3}
+  .contact{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;justify-content:space-between}
+  .contact > div:first-child{flex:1 1 420px}
+  .form label{font-size:13px;font-weight:600;color:#3B4660}
+  .form input{display:block;width:100%;margin-top:4px;padding:11px;border:1px solid #C9D3E4;border-radius:8px;font-size:15px;font-family:inherit}
+  .form input.bad{border-color:var(--no)}
+  .err{margin:0;font-size:14px;color:var(--no)}
+  .contact h2{font-size:40px;color:#0F5A54}
+  .form{flex:1 1 340px;background:#fff;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 28px rgba(20,35,60,.10)}
+  footer{background:var(--navy);color:#B9C6DE;font-size:13px;padding:24px 0}
+  [hidden]{display:none!important}
+  @media (max-width:600px){.card{padding:24px}.sizes{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <div class="brand">[TU EMPRESA]</div>
+  <nav><a href="#diagnostico">Autodiagnóstico</a><a href="#obligaciones">Obligaciones</a><a href="#contacto" class="hl">Contacto</a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">NOM-035-STPS-2018 · Factores de riesgo psicosocial</div>
+  <h1>¿Tu empresa cumple con la NOM-035?</h1>
+  <p>Responde unas preguntas en menos de 3 minutos y descubre qué obligaciones patronales te faltan según el número de trabajadores de tu centro de trabajo.</p>
+  <div class="btns"><a class="btn" href="#diagnostico">Iniciar autodiagnóstico</a><a class="btn btn-ghost" href="#contacto">Hablar con un asesor</a></div>
+</div></section>
+
+<section id="diagnostico" style="padding:0 24px 64px">
+  <div class="card">
+    <div><h2>Autodiagnóstico de cumplimiento</h2><p class="step">Paso 1 · ¿Cuántos trabajadores hay en tu centro de trabajo?</p></div>
+    <div class="sizes">
+      <button type="button" class="size" data-size="s"><b>Hasta 15</b>trabajadores</button>
+      <button type="button" class="size" data-size="m"><b>16 a 50</b>trabajadores</button>
+      <button type="button" class="size" data-size="l"><b>Más de 50</b>trabajadores</button>
+    </div>
+    <div id="paso2" hidden style="display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><p class="step">Paso 2 · Responde cada obligación</p><strong id="progreso" style="font-size:14px;color:var(--muted)"></strong></div>
+      <div class="bar"><div id="barra"></div></div>
+      <div id="preguntas" style="display:flex;flex-direction:column;gap:16px"></div>
+    </div>
+    <div id="resultado" class="result" hidden>
+      <div class="eyebrow">Tu resultado</div>
+      <h3 id="score"></h3>
+      <div id="conBrechas">
+        <p style="margin:0;color:#D5DEEF">Obligaciones pendientes:</p>
+        <ul id="listaBrechas"></ul>
+        <p class="big">Nosotros te podemos ayudar.</p>
+        <a class="btn" href="#contacto" style="margin-top:8px;align-self:flex-start">Dejar mis datos para que me contacten</a>
+      </div>
+      <p id="sinBrechas" style="margin:0;color:#D5DEEF">Tu empresa reporta cumplir todas las obligaciones que le aplican. ¿Quieres validarlo antes de una inspección de la STPS? Te acompañamos con una revisión documental.</p>
+      <button type="button" class="link-btn" id="reiniciar">Reiniciar autodiagnóstico</button>
+    </div>
+  </div>
+</section>
+
+<section id="obligaciones" class="block" style="padding-top:24px"><div class="wrap">
+  <h2 style="font-size:30px">Obligaciones patronales según el tamaño de tu centro de trabajo</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Obligación</th><th>Hasta 15</th><th>16 a 50</th><th>Más de 50</th></tr></thead>
+    <tbody>
+      <tr><td>5.1 Política de prevención de riesgos psicosociales</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>5.2 y 5.3 Identificar y analizar los FRPS (Cap. 7)</td><td>—</td><td>7.1.a; 7.2; 7.4 al 7.9</td><td>7.1.b; 7.2 al 7.9</td></tr>
+      <tr><td>5.4 Medidas para prevenir y controlar los FRPS (Cap. 8)</td><td>8.1 y 8.2</td><td>✓</td><td>✓</td></tr>
+      <tr><td>5.5 Identificar trabajadores sujetos a acontecimientos traumáticos severos</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>5.6 Exámenes médicos y evaluaciones psicológicas</td><td>—</td><td>✓</td><td>✓</td></tr>
+      <tr><td>5.7 Difundir y proporcionar información a los trabajadores</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>5.8 Llevar y mantener los registros</td><td>✓</td><td>✓</td><td>✓</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="contacto" class="block"><div class="wrap contact">
+  <div>
+    <h2>Nosotros te podemos ayudar</h2>
+    <p style="font-size:17px;color:#3B4660">Elaboramos tu política, aplicamos las guías de referencia, analizamos resultados, diseñamos el programa de intervención y dejamos listos tus registros para cualquier inspección.</p>
+  </div>
+  <form class="form" id="datos" novalidate>
+    <div style="font-weight:600;font-size:18px">Déjanos tus datos y te contactamos</div>
+    <label>Nombre *<input type="text" name="nombre" autocomplete="name"></label>
+    <label>Empresa *<input type="text" name="empresa" autocomplete="organization"></label>
+    <label>Puesto<input type="text" name="puesto" autocomplete="organization-title"></label>
+    <label>Ciudad / Estado<input type="text" name="ciudad"></label>
+    <p class="err" id="err" hidden>Escribe tu nombre y el nombre de tu empresa.</p>
+    <button type="submit" class="btn">Enviar por WhatsApp</button>
+    <div style="font-size:13px;color:#5B6880">Se abre WhatsApp con tus datos y tu resultado del autodiagnóstico ya escritos; solo da clic en enviar.</div>
+    <div style="font-size:13px;color:#5B6880">¿Prefieres escribirnos directo? WhatsApp: [TU NÚMERO] · Correo: [TU CORREO]</div>
+    <p style="margin:4px 0 0;font-size:12px;line-height:1.5;color:#5B6880;border-top:1px solid #E3E8F0;padding-top:12px"><strong>Aviso de privacidad simplificado.</strong> [NOMBRE O RAZÓN SOCIAL] es responsable del tratamiento de tu nombre, teléfono, empresa, puesto, ciudad y resultado del autodiagnóstico, que usaremos para contactarte y atender tu solicitud de asesoría. Con tu consentimiento, también para enviarte información de servicios, cursos y eventos; si no lo deseas, indícalo a [TU CORREO]. Consulta el <a href="aviso-privacidad.html">aviso de privacidad integral</a>.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">Este autodiagnóstico es orientativo y no sustituye una evaluación formal de cumplimiento de la NOM-035-STPS-2018. © [TU EMPRESA] · <a href="aviso-privacidad.html" style="color:#7FD3C7">Aviso de privacidad</a></div></footer>
+
+<script>
+/* ===== CONFIGURACIÓN: tu número de WhatsApp =====
+   Solo dígitos, con 52 (lada de México) + 10 dígitos. Ejemplo: "5215512345678" o "525512345678" */
+const WHATSAPP = "52XXXXXXXXXX";
+
+const TAM = { s: "Hasta 15", m: "16 a 50", l: "Más de 50" };
+function preguntas(size) {
+  return [
+    { id:"p1", ref:"5.1", corto:"Política de prevención de riesgos psicosociales", sizes:"sml",
+      texto:"¿Cuentas con una Política de Prevención de Riesgos Psicosociales por escrito y difundida?" },
+    { id:"p2", ref:"5.2 y 5.3", corto:"Identificación y análisis de los factores de riesgo psicosocial", sizes:"ml",
+      texto: size==="l" ? "¿Identificaste y analizaste los factores de riesgo psicosocial y evaluaste el entorno organizacional?" : "¿Identificaste y analizaste los factores de riesgo psicosocial de tus trabajadores?",
+      nota: size==="l" ? "Aplica 7.1.b y 7.2 al 7.9 (Guía de Referencia III)." : "Aplica 7.1.a, 7.2 y 7.4 al 7.9 (Guía de Referencia II)." },
+    { id:"p3", ref:"5.4", corto:"Medidas para prevenir y controlar los FRPS", sizes:"sml",
+      texto:"¿Adoptaste medidas para prevenir y controlar los factores de riesgo psicosocial y atender la violencia laboral?",
+      nota: size==="s" ? "Para tu tamaño aplican los numerales 8.1 y 8.2." : "Capítulo 8 de la norma." },
+    { id:"p4", ref:"5.5", corto:"Identificación de trabajadores con acontecimientos traumáticos severos", sizes:"sml",
+      texto:"¿Identificas a los trabajadores que fueron sujetos a acontecimientos traumáticos severos?" },
+    { id:"p5", ref:"5.6", corto:"Exámenes médicos y evaluaciones psicológicas", sizes:"ml",
+      texto:"¿Practicas exámenes médicos y evaluaciones psicológicas a trabajadores expuestos a violencia laboral o FRPS con alteraciones a la salud?" },
+    { id:"p6", ref:"5.7", corto:"Difusión de información a los trabajadores", sizes:"sml",
+      texto:"¿Difundes a tus trabajadores la política, las medidas de control, los resultados de la identificación y las posibles alteraciones a la salud?" },
+    { id:"p7", ref:"5.8", corto:"Registros", sizes:"sml",
+      texto:"¿Llevas y mantienes los registros de resultados, medidas adoptadas y trabajadores evaluados?" }
+  ].filter(q => q.sizes.includes(size));
+}
+
+let size = null, resp = {}, lista = [];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+document.querySelectorAll(".size").forEach(b => b.addEventListener("click", () => {
+  size = b.dataset.size; resp = {}; lista = preguntas(size);
+  document.querySelectorAll(".size").forEach(x => x.classList.toggle("on", x === b));
+  pintar();
+}));
+
+function pintar() {
+  $("paso2").hidden = !size;
+  $("preguntas").innerHTML = lista.map(q => `
+    <div class="q">
+      <div class="q-head"><span class="ref">${esc(q.ref)}</span>
+        <div><span class="q-text">${esc(q.texto)}</span>${q.nota ? `<span class="q-note">${esc(q.nota)}</span>` : ""}</div></div>
+      <div class="q-actions">
+        <button type="button" class="ans yes ${resp[q.id]==="si"?"on":""}" data-q="${q.id}" data-v="si">Sí cumplo</button>
+        <button type="button" class="ans no ${resp[q.id]==="no"?"on":""}" data-q="${q.id}" data-v="no">No / No estoy seguro</button>
+        ${resp[q.id]==="no" ? `<a class="help" href="#contacto">Nosotros te podemos ayudar →</a>` : ""}
+      </div>
+    </div>`).join("");
+  const n = lista.filter(q => resp[q.id]).length;
+  $("progreso").textContent = `${n} de ${lista.length} respondidas`;
+  $("barra").style.width = (lista.length ? n / lista.length * 100 : 0) + "%";
+  const listo = lista.length && n === lista.length;
+  $("resultado").hidden = !listo;
+  if (listo) {
+    const brechas = lista.filter(q => resp[q.id] === "no");
+    const ok = lista.length - brechas.length;
+    $("score").textContent = `Cumples ${ok} de ${lista.length} obligaciones (${Math.round(ok / lista.length * 100)}%)`;
+    $("conBrechas").hidden = !brechas.length;
+    $("sinBrechas").hidden = !!brechas.length;
+    $("listaBrechas").innerHTML = brechas.map(q => `<li>${esc(q.ref)} · ${esc(q.corto)}</li>`).join("");
+  }
+}
+
+$("preguntas").addEventListener("click", e => {
+  const b = e.target.closest(".ans"); if (!b) return;
+  resp[b.dataset.q] = b.dataset.v; pintar();
+});
+$("reiniciar").addEventListener("click", () => {
+  size = null; resp = {}; lista = [];
+  document.querySelectorAll(".size").forEach(x => x.classList.remove("on")); pintar();
+  $("diagnostico").scrollIntoView({ behavior: "smooth" });
+});
+
+/* Botones de WhatsApp: abren el chat con el resultado ya escrito */
+function mensajeWhatsApp(d) {
+  const respondidas = lista.filter(q => resp[q.id]);
+  const brechas = lista.filter(q => resp[q.id] === "no");
+  let t = "Hola, me interesa una asesoría para cumplir con la NOM-035.\n\n*Mis datos*";
+  t += `\nNombre: ${d.nombre}\nEmpresa: ${d.empresa}`;
+  if (d.puesto) t += `\nPuesto: ${d.puesto}`;
+  if (d.ciudad) t += `\nCiudad: ${d.ciudad}`;
+  if (respondidas.length) {
+    t += `\n\n*Autodiagnóstico*\nTamaño: ${TAM[size]} trabajadores\nCumplo ${respondidas.length - brechas.length} de ${lista.length} obligaciones`;
+    if (respondidas.length < lista.length) t += ` (respondí ${respondidas.length})`;
+    if (brechas.length) t += "\nMe faltan:\n" + brechas.map(q => `- ${q.ref} ${q.corto}`).join("\n");
+  } else {
+    t += "\n\n(No hice el autodiagnóstico)";
+  }
+  return t;
+}
+$("datos").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = e.target;
+  const d = Object.fromEntries([...new FormData(f)].map(([k, v]) => [k, String(v).trim()]));
+  const faltan = ["nombre", "empresa"].filter(k => !d[k]);
+  ["nombre", "empresa"].forEach(k => f.elements[k].classList.toggle("bad", faltan.includes(k)));
+  $("err").hidden = !faltan.length;
+  if (faltan.length) { f.elements[faltan[0]].focus(); return; }
+  window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensajeWhatsApp(d))}`, "_blank", "noopener");
+});
+</script>
+</body>
+</html>
