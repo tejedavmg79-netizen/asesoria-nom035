@@ -8,60 +8,64 @@
 <meta property="og:title" content="¿Tu empresa cumple con la NOM-036-1?">
 <meta property="og:description" content="Autodiagnóstico gratuito de obligaciones patronales NOM-036-1-STPS-2018: factores de riesgo ergonómico por manejo manual de cargas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
   /* ===== CONFIGURACIÓN DE COLORES ===== */
   :root{
-    --navy:#14233C; --ink:#0F1B33; --muted:#4A5872; --line:#E3E8F0; --bg:#F4F6FA;
-    --accent:#0F766E; --accent-dark:#115E59; --accent-soft:#E3F1EF; --accent-on-dark:#7FD3C7;
-    --ok:#15803D; --no:#B91C1C;
+    --navy:#0C4A57; --ink:#103A49; --ink-soft:#35505C; --muted:#56707A; --line:#E2EAE6; --border:#CBDAD5; --chip:#E4F2EF; --bg:#FAF7F2;
+    --accent:#1A7E7F; --accent-dark:#0F5F66; --accent-soft:#E4F2EF; --accent-on-dark:#F4B47A;
+    --teal-light:#40A89D; --peach:#F2A65A; --peach-soft:#FDEBD8; --peach-ink:#8A4A12; --sage:#9DBFA6;
+    --on-dark-muted:#CFE3E1; --on-dark-line:#6FA7AB;
+    --ok:#2F7D4F; --no:#B42318;
   }
   *{box-sizing:border-box}
   body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
-  h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0}
+  h1,h2,h3{font-family:Outfit,Inter,sans-serif;margin:0}
   a{color:var(--accent)} a:hover{color:var(--accent-dark)}
   button{font-family:inherit;cursor:pointer}
   .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  header{background:var(--navy);color:#fff}
+  header{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
   header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
-  .brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#fff;text-decoration:none}
+  .brand{font-family:Outfit,sans-serif;font-weight:700;font-size:22px;color:var(--ink);text-decoration:none;letter-spacing:.01em} .brand span{color:var(--accent)}
   nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
-  nav a{color:#fff;text-decoration:none} nav a.hl{color:var(--accent-on-dark);font-weight:600}
-  .hero{background:var(--navy);color:#fff;padding:56px 0 96px}
-  .eyebrow{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-on-dark);font-weight:600}
+  nav a{color:var(--ink);text-decoration:none} nav a:hover{color:var(--accent)} nav a.hl{color:var(--accent);font-weight:600}
+  .hero{background:radial-gradient(circle at 96% 8%, rgba(64,168,157,.30), transparent 26%),radial-gradient(circle at 84% 100%, rgba(242,166,90,.30), transparent 24%),radial-gradient(circle at 0% 100%, rgba(157,191,166,.30), transparent 22%),var(--bg);color:var(--ink);padding:56px 0 104px}
+  .hero h1{color:var(--ink)}
+  .eyebrow{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
   .hero h1{font-size:clamp(34px,5vw,52px);line-height:1.08;max-width:820px;margin:16px 0}
-  .hero p{font-size:19px;color:#D5DEEF;max-width:700px;margin:0}
+  .hero p{font-size:19px;color:var(--ink-soft);max-width:700px;margin:0}
   .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:10px;font-size:16px;border:none}
   .btn:hover{background:var(--accent-dark);color:#fff}
-  .btn-ghost{background:transparent;border:1px solid #7C93BF}
-  .card{max-width:880px;margin:-56px auto 0;background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(20,35,60,.12);padding:40px;display:flex;flex-direction:column;gap:24px}
+  .btn-ghost{background:#fff;border:1px solid var(--accent);color:var(--accent)} .btn-ghost:hover{background:var(--accent-soft);color:var(--accent-dark)}
+  .result .eyebrow{color:var(--accent-on-dark)}
+  .card{max-width:880px;margin:-56px auto 0;background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(12,74,87,.12);padding:40px;display:flex;flex-direction:column;gap:24px}
   .card h2{font-size:30px}
   .step{margin:0;color:var(--muted)}
   .apply{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  .opt{background:#fff;color:var(--navy);border:2px solid #C9D3E4;border-radius:12px;padding:18px 14px;font-size:15px;text-align:left}
+  .opt{background:#fff;color:var(--navy);border:2px solid var(--border);border-radius:12px;padding:18px 14px;font-size:15px;text-align:left}
   .opt b{display:block;font-size:18px;margin-bottom:2px}
   .opt.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-  .hint{font-size:13px;color:#5B6880;margin:0}
+  .hint{font-size:13px;color:var(--muted);margin:0}
   .bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden}
   .bar div{height:100%;width:0;background:var(--accent);transition:width .3s}
   .q{border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:14px}
   .q-head{display:flex;gap:14px;align-items:flex-start}
-  .ref{flex:none;background:#E9EEF5;color:var(--navy);font-weight:700;font-size:13px;border-radius:6px;padding:4px 8px;white-space:nowrap}
+  .ref{flex:none;background:var(--chip);color:var(--navy);font-weight:700;font-size:13px;border-radius:6px;padding:4px 8px;white-space:nowrap}
   .q-text{font-size:16px;font-weight:500}
-  .q-note{display:block;font-size:13px;color:#5B6880;margin-top:4px}
+  .q-note{display:block;font-size:13px;color:var(--muted);margin-top:4px}
   .q-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
   .ans{border-radius:8px;padding:10px 16px;min-height:44px;font-size:14px;font-weight:600;background:#fff}
   .ans.yes{color:var(--ok);border:1px solid #86C29B} .ans.yes.on{background:var(--ok);color:#fff}
   .ans.no{color:var(--no);border:1px solid #E5A3A3} .ans.no.on{background:var(--no);color:#fff}
-  .help{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;font-size:14px;padding:10px 14px;border-radius:8px;text-decoration:none}
+  .help{background:var(--peach-soft);color:var(--peach-ink);font-weight:700;font-size:14px;padding:10px 14px;border-radius:8px;text-decoration:none}
   .result{border-radius:14px;padding:28px;background:var(--navy);color:#fff;display:flex;flex-direction:column;gap:12px}
   .result h3{font-size:28px}
   .result ul{margin:0;padding-left:20px;color:#fff}
-  .result p{margin:0;color:#D5DEEF}
+  .result p{margin:0;color:var(--on-dark-muted)}
   .result a.inline{color:var(--accent-on-dark)}
-  .big{font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;color:var(--accent-on-dark) !important;margin:6px 0 0 !important}
-  .link-btn{align-self:flex-start;background:transparent;color:#D5DEEF;border:1px solid #7C93BF;border-radius:8px;padding:10px 16px;font-size:14px}
+  .big{font-family:Outfit,sans-serif;font-size:26px;font-weight:700;color:var(--accent-on-dark) !important;margin:6px 0 0 !important}
+  .link-btn{align-self:flex-start;background:transparent;color:var(--on-dark-muted);border:1px solid var(--on-dark-line);border-radius:8px;padding:10px 16px;font-size:14px}
   section.block{padding:64px 0}
   .tbl{overflow-x:auto;background:#fff;border-radius:14px;border:1px solid var(--line);margin-top:20px}
   table{width:100%;border-collapse:collapse;min-width:640px}
@@ -69,20 +73,20 @@
   td,th{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;vertical-align:top}
   .masses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
   .mass{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
-  .mass b{display:block;font-family:'Space Grotesk',sans-serif;font-size:30px;color:var(--navy)}
+  .mass b{display:block;font-family:Outfit,sans-serif;font-size:30px;color:var(--navy)}
   .mass span{font-size:14px;color:var(--muted)}
-  .small{font-size:13px;color:#5B6880;margin:12px 0 0}
+  .small{font-size:13px;color:var(--muted);margin:12px 0 0}
   #contacto{background:var(--accent-soft)}
   .contact{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;justify-content:space-between}
   .contact > div:first-child{flex:1 1 420px}
   .contact h2{font-size:40px;color:var(--accent-dark)}
-  .form{flex:1 1 340px;background:#fff;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 28px rgba(20,35,60,.10)}
-  .form label{font-size:13px;font-weight:600;color:#3B4660}
-  .form input{display:block;width:100%;margin-top:4px;padding:11px;border:1px solid #C9D3E4;border-radius:8px;font-size:15px;font-family:inherit}
+  .form{flex:1 1 340px;background:#fff;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 28px rgba(12,74,87,.10)}
+  .form label{font-size:13px;font-weight:600;color:var(--ink-soft)}
+  .form input{display:block;width:100%;margin-top:4px;padding:11px;border:1px solid var(--border);border-radius:8px;font-size:15px;font-family:inherit}
   .form input.bad{border-color:var(--no)}
   .err{margin:0;font-size:14px;color:var(--no)}
   .other{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
-  footer{background:var(--navy);color:#B9C6DE;font-size:13px;padding:24px 0}
+  footer{background:var(--navy);color:var(--on-dark-muted);font-size:13px;padding:24px 0}
   footer a{color:var(--accent-on-dark)}
   [hidden]{display:none!important}
   @media (max-width:700px){.card{padding:24px}.apply{grid-template-columns:1fr}.masses{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -91,7 +95,7 @@
 <body>
 
 <header><div class="wrap">
-  <a class="brand" href="index.html">NORMATIVA.COM</a>
+  <a class="brand" href="index.html">NORMATIVA<span>.COM</span></a>
   <nav>
     <a href="index.html">NOM-035</a>
     <a href="#diagnostico">Autodiagnóstico NOM-036</a>
@@ -173,7 +177,7 @@
 <section id="contacto" class="block"><div class="wrap contact">
   <div>
     <h2>Nosotros te podemos ayudar</h2>
-    <p style="font-size:17px;color:#3B4660">Identificamos las actividades de manejo manual de cargas, estimamos el nivel de riesgo, elaboramos el informe de análisis, el procedimiento de seguridad y el programa de ergonomía, capacitamos a tu personal y dejamos listos tus registros para cualquier inspección.</p>
+    <p style="font-size:17px;color:var(--ink-soft)">Identificamos las actividades de manejo manual de cargas, estimamos el nivel de riesgo, elaboramos el informe de análisis, el procedimiento de seguridad y el programa de ergonomía, capacitamos a tu personal y dejamos listos tus registros para cualquier inspección.</p>
   </div>
   <form class="form" id="datos" novalidate>
     <div style="font-weight:600;font-size:18px">Déjanos tus datos y te contactamos</div>
@@ -183,9 +187,9 @@
     <label>Ciudad / Estado<input type="text" name="ciudad"></label>
     <p class="err" id="err" hidden>Escribe tu nombre y el nombre de tu empresa.</p>
     <button type="submit" class="btn">Enviar por WhatsApp</button>
-    <div style="font-size:13px;color:#5B6880">Se abre WhatsApp con tus datos y tu resultado del autodiagnóstico ya escritos; solo da clic en enviar.</div>
-    <div style="font-size:13px;color:#5B6880">¿Prefieres escribirnos directo? WhatsApp: [TU NÚMERO] · Correo: [TU CORREO]</div>
-    <p style="margin:4px 0 0;font-size:12px;line-height:1.5;color:#5B6880;border-top:1px solid #E3E8F0;padding-top:12px"><strong>Aviso de privacidad simplificado.</strong> [NOMBRE O RAZÓN SOCIAL] es responsable del tratamiento de tu nombre, teléfono, empresa, puesto, ciudad y resultado del autodiagnóstico, que usaremos para contactarte y atender tu solicitud de asesoría. Con tu consentimiento, también para enviarte información de servicios, cursos y eventos; si no lo deseas, indícalo a [TU CORREO]. Consulta el <a href="aviso-privacidad.html">aviso de privacidad integral</a>.</p>
+    <div style="font-size:13px;color:var(--muted)">Se abre WhatsApp con tus datos y tu resultado del autodiagnóstico ya escritos; solo da clic en enviar.</div>
+    <div style="font-size:13px;color:var(--muted)">¿Prefieres escribirnos directo? WhatsApp: [TU NÚMERO] · Correo: [TU CORREO]</div>
+    <p style="margin:4px 0 0;font-size:12px;line-height:1.5;color:var(--muted);border-top:1px solid var(--line);padding-top:12px"><strong>Aviso de privacidad simplificado.</strong> [NOMBRE O RAZÓN SOCIAL] es responsable del tratamiento de tu nombre, teléfono, empresa, puesto, ciudad y resultado del autodiagnóstico, que usaremos para contactarte y atender tu solicitud de asesoría. Con tu consentimiento, también para enviarte información de servicios, cursos y eventos; si no lo deseas, indícalo a [TU CORREO]. Consulta el <a href="aviso-privacidad.html">aviso de privacidad integral</a>.</p>
   </form>
 </div></section>
 
